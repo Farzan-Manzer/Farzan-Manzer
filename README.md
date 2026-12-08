@@ -10,7 +10,6 @@ Forward Deployed Engineer based in Bengaluru. I work directly with customers, tu
 - AI governance and guardrails: policy engines, input and output checks, audit trails
 - Health tech built for compliance: ABHA / ABDM in India and GDPR in the EU
 - Fintech: secure, fast rewards and payments apps, from B2C to B2B
-- Websites and apps with [ProHQ](https://prohq.ai), from landing pages to 14-language platforms
 
 ### Experience
 
