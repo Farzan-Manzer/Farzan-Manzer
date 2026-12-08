@@ -1,26 +1,25 @@
-<h1>Hi, I'm Farzan 👋</h1>
+## Hi, I'm Farzan
 
-**Forward Deployed Engineer** — I sit in the room with customers, turn messy business problems into architecture, and ship the AI systems that solve them.
+Forward Deployed Engineer based in Bengaluru. I work directly with customers, turn their problems into system designs, and build AI products that run in production.
 
-🌐 **Portfolio:** [farzan.manzer.in](https://farzan.manzer.in) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/farzanmanzer) &nbsp;·&nbsp; ✉️ farzanmanzer@gmail.com
+**Portfolio:** [farzan.manzer.in](https://farzan.manzer.in) · **LinkedIn:** [farzanmanzer](https://www.linkedin.com/in/farzanmanzer) · **Email:** farzanmanzer@gmail.com
 
----
+### What I work on
 
-### What I build
-- 🤖 **Agentic AI systems** — multi-tenant agent orchestration with A2A, MCP and RAG
-- 🛡️ **AI governance & guardrails** — policy engines, input/output checks, audit trails
-- 🏥 **Compliance-first health tech** — ABHA / ABDM (India) and GDPR-aligned (EU) platforms
-- 💳 **Fintech** — secure, high-performance rewards & payments apps (B2C → B2B)
-- 🌍 **Websites & apps** with [ProHQ](https://prohq.ai) — from landing pages to 14-language platforms
+- Agentic AI systems: multi-tenant agent orchestration with A2A, MCP and RAG
+- AI governance and guardrails: policy engines, input and output checks, audit trails
+- Health tech built for compliance: ABHA / ABDM in India and GDPR in the EU
+- Fintech: secure, fast rewards and payments apps, from B2C to B2B
+- Websites and apps with [ProHQ](https://prohq.ai), from landing pages to 14-language platforms
 
-### Recently
-- **SourceWorx AI** — Forward Deployed Engineer · led 5 engineers on *Singularity*, a multi-tenant AI agent platform
-- **PLEM** — SDE · Flutter/GetX app, Shopify app, AI loyalty capture
-- **ProHQ** — Consulting partner · client websites and the ProHQ mobile app
+### Experience
+
+- **SourceWorx AI**, Forward Deployed Engineer. Led a team of 5 on Singularity, a multi-tenant AI agent platform.
+- **PLEM**, Software Development Engineer. Flutter app, Shopify app and AI loyalty capture.
+- **ProHQ**, Consulting partner. Client websites and the ProHQ mobile app.
 
 ### Stack
-`Python` `TypeScript` `FastAPI` `React` `Flutter` `PostgreSQL` `LangGraph` `A2A` `MCP` `RAG` `Docker` `Kubernetes` `AWS` `PyTorch`
 
----
+Python, TypeScript, FastAPI, React, Flutter, PostgreSQL, LangGraph, A2A, MCP, RAG, Docker, Kubernetes, AWS, PyTorch
 
-<sub>Most of my work lives in private company repos — the architecture and case studies are on <a href="https://farzan.manzer.in">my portfolio</a>.</sub>
+Most of my work is in private company repositories. Case studies and architecture are on [my portfolio](https://farzan.manzer.in).
